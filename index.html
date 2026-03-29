@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FindGuru — The Operating System for Offline Learning</title>
+    <meta name="description" content="Find trusted, verified tutors near you. Academics, competitive exams, career guidance & extracurricular — all in one platform. Book offline sessions with the best local tutors." />
+    <meta name="keywords" content="tutor, offline learning, find tutor near me, home tutor, coaching, career guidance" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#/" class="nav-logo" id="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Find<span class="logo-accent">Guru</span></span>
+            </a>
+            
+            <div class="nav-links" id="nav-links">
+                <a href="#/" class="nav-link" data-page="home">Home</a>
+                <a href="#/search" class="nav-link" data-page="search">Find Tutors</a>
+                <a href="#/about" class="nav-link" data-page="about">How It Works</a>
+            </div>
+            
+            <div class="nav-actions" id="nav-actions">
+                <!-- Dynamic: Login/Signup or Profile -->
+            </div>
+            
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="#/" class="mobile-link" data-page="home">Home</a>
+            <a href="#/search" class="mobile-link" data-page="search">Find Tutors</a>
+            <a href="#/about" class="mobile-link" data-page="about">How It Works</a>
+            <div class="mobile-actions" id="mobile-actions"></div>
+        </div>
+    </div>
+    
+    <!-- Main Content -->
+    <main id="app" class="main-content">
+        <!-- Pages render here -->
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#/" class="footer-logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">Find<span class="logo-accent">Guru</span></span>
+                    </a>
+                    <p class="footer-desc">The Operating System for Offline Learning. Find trusted, verified tutors near you for academics, competitive exams, career guidance &amp; more.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter" class="social-icon"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i data-lucide="instagram" class="social-icon"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin" class="social-icon"></i></a>
+                        <a href="#" class="social-link" aria-label="YouTube"><i data-lucide="youtube" class="social-icon"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Platform</h4>
+                    <a href="#/search" class="footer-link">Find Tutors</a>
+                    <a href="#/signup" class="footer-link">Become a Tutor</a>
+                    <a href="#/about" class="footer-link">How It Works</a>
+                    <a href="#" class="footer-link">Pricing</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Domains</h4>
+                    <a href="#/search?domain=academics" class="footer-link">Academics</a>
+                    <a href="#/search?domain=competitive" class="footer-link">Competitive Exams</a>
+                    <a href="#/search?domain=career" class="footer-link">Career Guidance</a>
+                    <a href="#/search?domain=extracurricular" class="footer-link">Extracurricular</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Support</h4>
+                    <a href="#" class="footer-link">Help Center</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FindGuru. All rights reserved.</p>
+                <p>Made with ❤️ for learners everywhere</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/pages/home.js"></script>
+    <script src="js/pages/auth.js"></script>
+    <script src="js/pages/search.js"></script>
+    <script src="js/pages/tutor.js"></script>
+    <script src="js/pages/booking.js"></script>
+    <script src="js/pages/dashboard.js"></script>
+    <script src="js/reviews.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
